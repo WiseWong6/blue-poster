@@ -249,6 +249,12 @@ outputs/blue-poster/
 
 <p><img src="assets/social/xiaohongshu-qr.jpg" width="180" alt="歪斯Wise 小红书名片"></p>
 
+## Star 增长趋势
+
+<a href="https://www.star-history.com/?repos=WiseWong6%2Fblue-poster&amp;type=date&amp;legend=top-left">
+  <img src="https://api.star-history.com/svg?repos=WiseWong6/blue-poster&amp;type=date&amp;legend=top-left" width="100%" alt="Blue Poster 的 GitHub Star 增长趋势">
+</a>
+
 ## License
 
 [MIT](LICENSE) © 2026 Wise Wong
